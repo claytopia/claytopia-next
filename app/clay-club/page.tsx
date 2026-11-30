@@ -135,7 +135,7 @@ export default function ClayClubPage() {
                 />
               </div>
               <h3 className="font-serif text-2xl mb-2">10er Karte</h3>
-              <p className="text-3xl font-light mb-4">200,-€</p>
+              <p className="text-3xl font-light mb-4">230,-€ <span className="text-sm text-foreground-muted">(23,-€ pro Termin)</span></p>
               <p className="text-foreground-muted text-sm flex-grow">
                 Flexibel einsetzbar, 6 Monate gültig. Bis zu 2 Personen können eine 10er-Karte nutzen.
               </p>
@@ -152,7 +152,7 @@ export default function ClayClubPage() {
                 />
               </div>
               <h3 className="font-serif text-2xl mb-2">5er Karte</h3>
-              <p className="text-3xl font-light mb-4">120,-€</p>
+              <p className="text-3xl font-light mb-4">130,-€ <span className="text-sm text-foreground-muted">(26,-€ pro Termin)</span></p>
               <p className="text-foreground-muted text-sm flex-grow">
                  Flexibel einsetzbar, 6 Monate gültig.
               </p>

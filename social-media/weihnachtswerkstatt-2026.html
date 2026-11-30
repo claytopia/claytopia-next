@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1080px; }
+  body {
+    background:#FBF8F4;
+    font-family:'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    display:flex; flex-direction:column;
+  }
+  .photo {
+    position:relative;
+    height:360px; width:100%;
+    background:url('file:///Users/piakadasch/sources/claytopia-next/public/20251116_130246.jpg') center 40% / cover no-repeat;
+  }
+  .price {
+    position:absolute; right:72px; bottom:-70px;
+    width:140px; height:140px; border-radius:50%;
+    background:#B4674A; color:#FFFFFF;
+    display:flex; align-items:center; justify-content:center;
+    font-size:40px; font-weight:600;
+    box-shadow:0 6px 18px rgba(43,35,32,.25);
+  }
+  .content {
+    flex:1;
+    padding:36px 72px 40px 72px;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .kicker {
+    font-size:20px; font-weight:600; letter-spacing:.22em; text-transform:uppercase;
+    color:#B4674A;
+  }
+  .rule { width:96px; height:3px; background:#B4674A; margin:16px 0 18px 0; }
+  h1 {
+    font-family:'Playfair Display', Georgia, serif;
+    font-size:56px; line-height:64px; font-weight:600; color:#2B2320;
+    max-width:760px;
+  }
+  .subtitle {
+    margin-top:18px;
+    font-family:'Playfair Display', Georgia, serif;
+    font-size:24px; line-height:32px; font-weight:500; color:#B4674A;
+  }
+  .date {
+    margin-top:8px;
+    font-size:26px; font-weight:600; color:#4A403B;
+  }
+  .text { margin-top:12px; font-size:19px; line-height:28px; color:#4A403B; }
+  .text p + p { margin-top:10px; }
+  .footer {
+    display:flex; align-items:flex-end; justify-content:space-between; gap:32px;
+    border-top:1px solid #E8DED2; padding-top:24px;
+  }
+  .more { font-size:17px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:#B4674A; margin-bottom:6px; }
+  .url { font-size:26px; font-weight:600; color:#4A403B; letter-spacing:.01em; }
+  .sub { font-size:19px; color:#8A7A6E; margin-top:8px; }
+  .logo { height:58px; width:auto; mix-blend-mode:multiply; }
+</style>
+</head>
+<body>
+  <div class="photo"><div class="price">59&nbsp;&euro;</div></div>
+  <div class="content">
+    <div>
+      <div class="kicker">Workshop</div>
+      <div class="rule"></div>
+      <h1>Weihnachtswerkstatt</h1>
+      <div class="date">Sonntag, 22.11.2026 &middot; 14&ndash;17 Uhr</div>
+      <div class="subtitle">Ein entspannter Sonntagnachmittag mit Plätzchen, Tee und selbstgemachter Keramik</div>
+      <div class="text">
+        <p>Drei Stunden lang könnt ihr eure ganz persönlichen Weihnachtsstücke aus Ton gestalten. Ob Lichterhäuschen, Kerzenhalter, Anhänger oder ein kleines Schälchen in Tannenbaumform &ndash; als selbstgemachtes Geschenk für eure Lieblingsmenschen oder als kleine Keramik-Schätze für das eigene Zuhause.</p>
+        <p>Vorkenntnisse braucht ihr nicht: Ich leite euch individuell an und eine große Auswahl an weihnachtlichen Vorlagen und Dekorationen steht für euch bereit. Natürlich könnt ihr auch etwas ganz ohne weihnachtlichen Bezug herstellen ;)</p>
+        <p>Also: Schnappt euch eure Lieblingsmenschen, kommt in Weihnachtsstimmung und töpfert schon mal die ersten Geschenke für unter den Weihnachtsbaum.</p>
+      </div>
+    </div>
+    <div class="footer">
+      <div>
+        <div class="more">Mehr Infos</div>
+        <div class="url">claytopia.de/workshops</div>
+        <div class="sub">Rösrath &middot; 4&ndash;10 Personen &middot; Anfragen an hello@claytopia.de</div>
+      </div>
+      <img class="logo" src="file:///Users/piakadasch/sources/claytopia-next/public/img/newsletter-logo.png" alt="" />
+    </div>
+  </div>
+</body>
+</html>

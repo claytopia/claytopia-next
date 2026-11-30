@@ -23,8 +23,8 @@ Du entscheidest flexibel, an welchen Tagen du teilnehmen möchtest – auch mehr
 
 ## Kosten
 
-Clay Club-Karte 10er: 200,-€
-Clay Club-Karte 5er: 120,-€
+Clay Club-Karte 10er: 230,-€
+Clay Club-Karte 5er: 130,-€
 Schnuppertermin: 25,-€ (maximal 2x möglich. Beim anschließenden Kauf einer Club-Karte, werden 25,-€ angerechnet)
 + individuelle Kosten für Brände
   Die Club-Karten sind ab Kaufdatum 6 Monate gültig und flexibel einsetzbar. Sie sind personenbezogen und nicht übertragbar. Allerdings könnt ihr euch eine Karte teilen – bei der 5er-Karte mit bis zu zwei, bei der 10er-Karte mit bis zu drei Personen. Voraussetzung ist, dass alle Namen bereits beim Kauf der Karte angegeben werden.
