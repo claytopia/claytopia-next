@@ -16,25 +16,23 @@ export default function Home() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-black/30 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-black/45 mix-blend-multiply" />
         </div>
 
         {/* Hero Content */}
         <Container className="relative z-10 text-center text-white">
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl mb-6 tracking-tight drop-shadow-lg">
-            Claytopia
+          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl mb-6 tracking-tight leading-tight drop-shadow-lg">
+            Zeit für dich.<br />Hände im Ton.
           </h1>
-          {/*
-          <p className="text-xl md:text-2xl font-light tracking-wide mb-10 text-white/90 max-w-2xl mx-auto">
-            Time to get dirty
+          <p className="text-lg md:text-2xl font-light mb-10 text-white/90 max-w-2xl mx-auto leading-relaxed drop-shadow">
+            Abtauchen, die Zeit vergessen – und am Ende etwas in der Hand halten, das du dir vorher nicht zugetraut hättest.
           </p>
-          */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a 
-              href="/clay-club" 
+            <a
+              href="/clay-club"
               className="px-8 py-3 bg-white text-stone-900 font-medium tracking-wide hover:bg-stone-100 transition-colors rounded-sm"
             >
-              Clay Club
+              Clay Club entdecken
             </a>
             <a 
               href="/workshops" 
@@ -82,11 +80,42 @@ export default function Home() {
         </Container>
       </section>
 */}
+      {/* MOMENTS SECTION */}
+      <section className="py-24 bg-background">
+        <Container>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16 text-center">
+            {[
+              {
+                num: '01',
+                title: 'Abtauchen',
+                text: 'Handy weg, Hände in den Ton. Hier zählt nur, was gerade vor dir entsteht – und plötzlich ist der Abend vorbei.',
+              },
+              {
+                num: '02',
+                title: 'Ungeahntes schaffen',
+                text: 'Ob deine erste Schale oder eine eigene Serie: Du wirst überrascht sein, was in deinen Händen steckt.',
+              },
+              {
+                num: '03',
+                title: 'Gemeinsam',
+                text: 'Austauschen, sich gegenseitig inspirieren, viel lachen – oder einfach still nebeneinander arbeiten. Beides fühlt sich hier richtig an.',
+              },
+            ].map((moment) => (
+              <div key={moment.num} className="space-y-3">
+                <div className="font-serif text-3xl text-primary">{moment.num}</div>
+                <h2 className="font-serif text-2xl md:text-3xl">{moment.title}</h2>
+                <p className="text-foreground-muted leading-relaxed max-w-sm mx-auto">{moment.text}</p>
+              </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       {/* SERVICES GRID */}
       <section className="py-24 bg-background-alt">
         <Container>
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="font-serif text-3xl md:text-4xl mb-4">Mein Angebot</h2>
+            <h2 className="font-serif text-3xl md:text-4xl mb-4">Dein Weg zu uns</h2>
             {/* <p className="text-foreground-muted">
               Finde das passende Angebot für deine kreative Reise.
             </p>
