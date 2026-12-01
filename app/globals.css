@@ -24,21 +24,25 @@
   --terra-600: #A66236;
   --terra-700: #8A4B22;
 
-  /* Semantic Tokens */
-  --background: var(--clay-50);
-  --background-alt: var(--clay-100);
-  --foreground: var(--clay-800);
-  --foreground-muted: var(--clay-600);
-  
-  --primary: var(--terra-500);
-  --primary-foreground: #FFFFFF;
-  
-  --secondary: var(--clay-200);
-  --secondary-foreground: var(--clay-800);
+  /* Semantic Tokens (Startseiten-Entwurf Dez. 2026) */
+  --background: #F4EFE8;      /* warmes Beige */
+  --background-alt: #EAE2D6;  /* Abschnitts-Hintergrund */
+  --surface: #FBF8F3;         /* Karten */
+  --foreground: #2B2320;      /* dunkles Braun */
+  --foreground-muted: #4A3F39;
+  --foreground-soft: #5A4E46;
 
-  --border: var(--clay-300);
-  --input: var(--clay-200);
-  --ring: var(--terra-400);
+  --primary: #9A5238;         /* Terrakotta (Text/Links) */
+  --primary-foreground: #FFFFFF;
+  --accent: #B4674A;          /* Terrakotta (Illustrationen) */
+  --accent-soft: #E0A58E;     /* Terrakotta auf dunklem Grund */
+
+  --secondary: #DCD2C4;
+  --secondary-foreground: #2B2320;
+
+  --border: #CFC4B6;
+  --input: #DCD2C4;
+  --ring: #B4674A;
 
   /* Radius - slightly sharper for 'studio' feel */
   --radius: 0.25rem;
@@ -59,6 +63,10 @@
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-border: var(--border);
+  --color-surface: var(--surface);
+  --color-foreground-soft: var(--foreground-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
   
   /* Typography */
   --font-sans: var(--font-sans), system-ui, sans-serif;

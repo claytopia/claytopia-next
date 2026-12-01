@@ -13,12 +13,12 @@ export function AuthButton({ isLoggedIn, className }: { isLoggedIn: boolean; cla
     router.refresh()
   }
 
-  const defaultClass = "text-sm font-medium text-foreground/80 hover:text-primary transition-colors uppercase tracking-wide"
+  const defaultClass = "text-[13px] font-medium text-foreground-soft hover:text-primary transition-colors"
 
   if (!isLoggedIn) {
     return (
       <a href="/login" className={className ?? defaultClass}>
-        Members
+        Login
       </a>
     )
   }

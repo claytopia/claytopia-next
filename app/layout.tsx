@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Lato } from "next/font/google";
+import { Playfair_Display, Montserrat } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Header } from './components/Header';
@@ -11,9 +11,9 @@ const playfairDisplay = Playfair_Display({
   display: "swap",
 });
 
-const lato = Lato({
+const montserrat = Montserrat({
   subsets: ["latin"],
-  weight: ["300", "400", "700"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-sans",
   display: "swap",
 });
@@ -29,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="de" className={`${playfairDisplay.variable} ${lato.variable}`}>
+    <html lang="de" className={`${playfairDisplay.variable} ${montserrat.variable}`}>
       <body className="font-sans bg-background text-foreground antialiased">
         <div className="flex min-h-screen flex-col">
           <Header />

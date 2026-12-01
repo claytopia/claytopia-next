@@ -40,12 +40,12 @@ export default function AboutPage() {
             
             {/* Image Column */}
             <div className="relative aspect-[4/5] md:aspect-square lg:order-2">
-              <div className="absolute inset-0 bg-stone-100 rounded-sm transform translate-x-4 translate-y-4 -z-10" />
               <Image 
-                src="/img/about/aboutme.png" 
+                src="/img/about/IMG_1399.jpg" 
                 alt="Pia von Claytopia" 
                 fill 
-                className="object-cover rounded-sm"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-cover object-top rounded-sm"
               />
             </div>
 

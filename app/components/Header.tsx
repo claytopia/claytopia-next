@@ -23,9 +23,9 @@ export async function Header() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
       <Container>
-        <div className="flex h-20 items-center justify-between">
+        <div className="flex h-20 items-center justify-between gap-10">
           {/* Logo */}
-          <Link href="/" className="font-serif text-2xl font-bold tracking-tight text-foreground hover:text-primary transition-colors">
+          <Link href="/" className="md:order-last shrink-0 font-serif text-2xl tracking-tight text-foreground hover:text-primary transition-colors">
             Claytopia
           </Link>
 
@@ -35,25 +35,25 @@ export async function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors uppercase tracking-wide"
+                className="text-[15px] font-medium text-foreground hover:text-primary transition-colors"
               >
                 {item.label}
               </Link>
             ))}
             {isLoggedIn && (
               <Link href="/members"
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors uppercase tracking-wide">
+                className="text-[15px] font-medium text-foreground hover:text-primary transition-colors">
                 Members
               </Link>
             )}
             {isAdmin && (
               <>
                 <Link href="/admin/sessions"
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors uppercase tracking-wide">
+                  className="text-[15px] font-medium text-foreground hover:text-primary transition-colors">
                   Sessions verwalten
                 </Link>
                 <Link href="/admin/members"
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors uppercase tracking-wide">
+                  className="text-[15px] font-medium text-foreground hover:text-primary transition-colors">
                   Mitglieder verwalten
                 </Link>
               </>

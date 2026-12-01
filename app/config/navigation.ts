@@ -1,7 +1,7 @@
 export const navItems = [
-  { href: '/clay-club', label: 'Clay Club' },
+  { href: '/#wege', label: 'Töpfern' },
+  // { href: '/#bemalen', label: 'Keramik bemalen' }, // vorerst ausgeblendet, bis Infos zu den Mal-Nachmittagen da sind
   { href: '/brennservice', label: 'Brennservice' },
-  { href: '/workshops', label: 'Workshops' },
   { href: '/about', label: 'Über mich' },
   { href: '/contact', label: 'Kontakt' },
 ];
